@@ -16,8 +16,6 @@ These are examples of other parameters you can configure. Look into [Configurati
     'name': 'crypto',
     'crypto': 'cardano',
     'base_currency': 'sats',
-    'update_frequency': 60,
-    'duration': 300,
 },
 ```
 
@@ -26,9 +24,6 @@ These are examples of other parameters you can configure. Look into [Configurati
     'name': 'crypto',
     'crypto': 'ethereum',
     'base_currency': 'btc',
-    'update_frequency': 60,
-    'duration': 300,
-    'align': 'center',
 },
 ```
 
@@ -37,9 +32,6 @@ These are examples of other parameters you can configure. Look into [Configurati
     'name': 'crypto',
     'crypto': 'polkadot',
     'base_currency': 'usd',
-    'update_frequency': 60,
-    'duration': 300,
-    'align': 'left',
 
 },
 ```
