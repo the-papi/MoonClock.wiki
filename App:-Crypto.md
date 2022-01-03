@@ -24,6 +24,7 @@ These are examples of other parameters you can configure. Look into [Configurati
     'name': 'crypto',
     'crypto': 'ethereum',
     'base_currency': 'btc',
+    'duration': 60,
 },
 ```
 
@@ -32,6 +33,7 @@ These are examples of other parameters you can configure. Look into [Configurati
     'name': 'crypto',
     'crypto': 'polkadot',
     'base_currency': 'usd',
+    'update_frequency': 5,
 
 },
 ```
