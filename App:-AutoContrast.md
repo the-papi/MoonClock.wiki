@@ -28,7 +28,7 @@ Latitude of your location
 Longitude of your location 
 
 #### contrast_after_sunrise
-Contrast value at night.
+Contrast value (0-255) at night.
 
 #### contrast_after_sunset
-Contrast value during a day.
+Contrast value (0-255) during a day.
