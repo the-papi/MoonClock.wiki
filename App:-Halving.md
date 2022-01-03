@@ -1,4 +1,4 @@
-Halving is an application that shows the number of blocks until the next Bitcoin halving. This is a significant event for the whole Bitcoin community, especially for Bitcoin miners.
+Halving is an application that shows the number of blocks until the next Bitcoin halving. This is a significant event for the whole Bitcoin community, especially for Bitcoin miners because the block subsidy is cut in half.
 
 This is a minimum you must specify in your conf.py
 ```
