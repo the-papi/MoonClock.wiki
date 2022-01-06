@@ -1,5 +1,5 @@
-Welcome to the MoonClock wiki!
+### Welcome to the MoonClock wiki!
 
 MoonClock is a minimalistic Bitcoin ticker but not only that.
 
-Currently, you can set up a few really useful apps like AutoContrast, Blockheigh, Crypto, Fees, Halving, MarketCap, MoscowTime, Text, and Time. Find more information about them on their App pages in the menu.
+Currently, you can set up a few really useful apps like [AutoContrast](https://github.com/the-papi/MoonClock/wiki/App:-AutoContrast), [Blockheight](https://github.com/the-papi/MoonClock/wiki/App:-Blockheight), [Crypto](https://github.com/the-papi/MoonClock/wiki/App:-Crypto), [Fees](https://github.com/the-papi/MoonClock/wiki/App:-Fees), [Halving](https://github.com/the-papi/MoonClock/wiki/App:-Halving), [MarketCap](https://github.com/the-papi/MoonClock/wiki/App:-MarketCap), [MoscowTime](https://github.com/the-papi/MoonClock/wiki/App:-MoscowTime), [Text](https://github.com/the-papi/MoonClock/wiki/App:-Text), and [Time](https://github.com/the-papi/MoonClock/wiki/App:-Time). Find more information about them on their App pages in the menu.
