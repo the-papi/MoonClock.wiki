@@ -14,7 +14,7 @@ This is an example of other parameters you can configure. Look into [Configurati
 {
   'name': 'fees',
   'duration': 60,
-  'update_frequency': '5',
+  'update_frequency': 5,
 },
 ```
 
