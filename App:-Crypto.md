@@ -49,3 +49,6 @@ The base currency you are familiar with (e.g. usd, eur, gbp, btc, sats, etc.).
 ### Other app-specific parameters
 #### decimals
 You can specify the number of decimal places shown. This is a practical solution e.g. cardano/btc, ethereum/btc pairs.
+
+#### thousands_separator
+You can specify your own thousands separator e.g. `' '`, `', '`.
