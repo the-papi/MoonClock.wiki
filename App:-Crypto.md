@@ -38,6 +38,16 @@ These are examples of other parameters you can configure. Look into [Configurati
 
 },
 ```
+
+```
+{
+    'name': 'crypto',
+    'crypto': 'bitcoin',
+    'base_currency': 'usd',
+    'thousands_separator': ' ',
+},
+```
+
 ### Required parameters
 #### name
 Identify the app by its name.
